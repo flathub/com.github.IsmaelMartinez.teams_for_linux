@@ -47,8 +47,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/PJK/libcbor.git
-        tag: v0.15.0
-        commit: cf5bd4bd293ce730b9455fa9cd822166c3dc4599
+        tag: v0.15.1
+        commit: c93dd003c7460b19cef70404e466b236927934c3
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
