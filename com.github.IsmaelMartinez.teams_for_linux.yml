@@ -81,8 +81,8 @@ modules:
       - type: file
         dest-filename: teams-for-linux.deb
         only-arches: [x86_64]
-        url: https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.1/teams-for-linux_2.35.1_amd64.deb
-        sha256: 93b9f12fb9d49f4b7aee9bf631cd2ca0973b93fe27a6b6b13a4fe7d969a20722
+        url: https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux_2.36.0_amd64.deb
+        sha256: c9730aefd189fcf8cf1bd4440e8eee1612406cb179faff77748d47dc2a95662f
         x-checker-data:
           is-main-source: true
           type: json
@@ -94,8 +94,8 @@ modules:
       - type: file
         dest-filename: teams-for-linux.deb
         only-arches: [aarch64]
-        url: https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.1/teams-for-linux_2.35.1_arm64.deb
-        sha256: 3fd3c99755daa1cec19c2fcc0693b10b397bd4808f4a8af9431ad0bd8187208f
+        url: https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux_2.36.0_arm64.deb
+        sha256: bea7082b5e75a2419dbbf34b9838a56a9943e7287980519eba1ea9f800520b69
         x-checker-data:
           type: json
           url: https://api.github.com/repos/IsmaelMartinez/teams-for-linux/releases/latest
@@ -105,8 +105,8 @@ modules:
 
       - type: file
         dest-filename: com.github.IsmaelMartinez.teams_for_linux.metainfo.xml
-        url: https://raw.githubusercontent.com/IsmaelMartinez/teams-for-linux/v2.35.1/com.github.IsmaelMartinez.teams_for_linux.appdata.xml
-        sha256: 06e2c17ea1b93cacffc5ee2ebff42a545f3d49bbda9dc10719bc0115a69495a5
+        url: https://raw.githubusercontent.com/IsmaelMartinez/teams-for-linux/v2.36.0/com.github.IsmaelMartinez.teams_for_linux.appdata.xml
+        sha256: 7e815c8ac2fbc089aacba974058d1ecb2a67ed615a6ce31d323cb543d9dd2235
         x-checker-data:
           type: json
           url: https://api.github.com/repos/IsmaelMartinez/teams-for-linux/releases/latest
